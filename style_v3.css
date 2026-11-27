@@ -75,7 +75,7 @@ html {
 /* ────────────────────── MENU BAR (Sticky + Full-Bleed) ────────────────────── */
 
 .menu-bar {
-  background-color: var(--menu-bg-light);
+/*  background-color: var(--menu-bg-light); */
   padding: 0rem 2rem;
   height: 4.5rem;
   display: flex;
@@ -92,7 +92,7 @@ html {
 }
 
 [data-theme="dark"] .menu-bar {
-  background: var(--menu-bg-dark);
+/*  background: var(--menu-bg-dark); */
   transition: background-color 0.2s ease-out;
   background-image: url('meta/stormlike_logo_color_dark.svg');
   background-repeat: no-repeat;
