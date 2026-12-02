@@ -54,7 +54,7 @@ html, body {
 }
 
 .container-menu-bar {
-    background-color: var(--menu-bg-light);
+background-color: var(--menu-bg-light);
     transition: background-color 0.2s ease;
       margin-inline: auto;
   position: fixed;
@@ -64,7 +64,7 @@ html, body {
   z-index: 1000;
 }
 [data-theme="dark"] .container-menu-bar {
-  background: var(--menu-bg-dark);
+background-color: var(--menu-bg-dark);
   transition: background-color 0.2s ease-out;
 }
 
