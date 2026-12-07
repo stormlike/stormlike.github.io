@@ -72,23 +72,69 @@
   <!-- First two gallery rows – always visible -->
   <section aria-label="Image gallery">
     <div class="gallery">
-      <img src="content/sunrise.jpg" alt="Sunrise" loading="lazy"/>
-      <img src="content/autumn_frost.jpg" alt="Autumn Frost" loading="lazy"/>
-      <img src="content/winter_sun.jpg" alt="Winter Sun" loading="lazy"/>
-      <img src="content/iceland_mountain.jpg" alt="Iceland Mountain" loading="lazy"/>
-      <img src="content/thai_fishingboats.jpg" alt="Thai Fishing Boats" loading="lazy"/>
-      <img src="content/waterfall.jpg" alt="Waterfall" loading="lazy"/>
+      <picture>
+        <source srcset="content/sunrise.avif" type="image/avif">
+        <img src="content/sunrise.jpg" alt="Sunrise" loading="lazy" decoding="async">
+      </picture>
+
+      <picture>
+        <source srcset="content/autumn_frost.avif" type="image/avif">
+        <img src="content/autumn_frost.jpg" alt="Autumn Frost" loading="lazy" decoding="async">
+      </picture>
+
+      <picture>
+        <source srcset="content/winter_sun.avif" type="image/avif">
+        <img src="content/winter_sun.jpg" alt="Winter Sun" loading="lazy" decoding="async">
+      </picture>
+
+      <picture>
+        <source srcset="content/iceland_waterfall.avif" type="image/avif">
+        <img src="content/iceland_waterfall.jpg" alt="Iceland Waterfall" loading="lazy" decoding="async">
+      </picture>
+
+      <picture>
+        <source srcset="content/thai_fishingboats.avif" type="image/avif">
+        <img src="content/thai_fishingboats.jpg" alt="Thai Fishing Boats" loading="lazy" decoding="async">
+      </picture>
+
+      <picture>
+        <source srcset="content/waterfall.avif" type="image/avif">
+        <img src="content/waterfall.jpg" alt="Waterfall" loading="lazy" decoding="async">
+      </picture>
     </div>
   </section>
 
   <section aria-label="Image gallery">
     <div class="gallery">
-      <img src="content/iceland_cabin.jpg" alt="Iceland Cabin" loading="lazy"/>
-      <img src="content/thai_sunset.jpg" alt="Thai Sunset" loading="lazy"/>
-      <img src="content/rocky_waterfall.jpg" alt="Waterfall" loading="lazy"/>
-      <img src="content/bridge.jpg" alt="Bridge" loading="lazy"/>
-      <img src="content/frost_lake.jpg" alt="Frost Lake" loading="lazy"/>
-      <img src="content/rainbow.jpg" alt="Rainbow" loading="lazy"/>
+      <picture>
+        <source srcset="content/iceland_cabin.avif" type="image/avif">
+        <img src="content/iceland_cabin.jpg" alt="Iceland Cabin" loading="lazy" decoding="async">
+      </picture>
+
+      <picture>
+        <source srcset="content/thai_sunset.avif" type="image/avif">
+        <img src="content/thai_sunset.jpg" alt="Thai Sunset" loading="lazy" decoding="async">
+      </picture>
+      
+      <picture>
+        <source srcset="content/mushroom.avif" type="image/avif">
+        <img src="content/mushroom.jpg" alt="Mushrooms" loading="lazy" decoding="async">
+      </picture>
+      
+      <picture>
+        <source srcset="content/bridge.avif" type="image/avif">
+        <img src="content/bridge.jpg" alt="Bridge" loading="lazy" decoding="async">
+      </picture>
+      
+      <picture>
+        <source srcset="content/frost_lake.avif" type="image/avif">
+        <img src="content/frost_lake.jpg" alt="Frost Lake" loading="lazy" decoding="async">
+      </picture>
+      
+      <picture>
+        <source srcset="content/rainbow.avif" type="image/avif">
+        <img src="content/rainbow.jpg" alt="Rainbow" loading="lazy" decoding="async">
+      </picture>
     </div>
   </section>
 
@@ -96,22 +142,69 @@
   <template id="gallery-2">
     <section aria-label="Image gallery" data-gallery="2">
       <div class="gallery">
-        <img src="content/sunrays.jpg" alt="Sunrays" loading="lazy"/>
-        <img src="content/mushroom.jpg" alt="Mushrooms" loading="lazy"/>
-        <img src="content/stone_bridge.jpg" alt="Stone Bridge" loading="lazy"/>
-        <img src="content/aerochrome.jpg" alt="Aerochrome" loading="lazy"/>
-        <img src="content/iceland_waterfall.jpg" alt="Iceland waterfall="lazy"/>
-        <img src="content/bokeh.jpg" alt="Bokeh" loading="lazy"/>
+        <picture>
+          <source srcset="content/sunrays.avif" type="image/avif">
+          <img src="content/sunrays.jpg" alt="Sunrays" loading="lazy" decoding="async">
+        </picture>
+        
+        <picture>
+          <source srcset="content/rocky_waterfall.avif" type="image/avif">
+          <img src="content/rocky_waterfall.jpg" alt="Waterfall" loading="lazy" decoding="async">
+        </picture>
+        
+        <picture>
+          <source srcset="content/stone_bridge.avif" type="image/avif">
+          <img src="content/stone_bridge.jpg" alt="Stone Bridge" loading="lazy" decoding="async">
+        </picture>
+        
+        <picture>
+          <source srcset="content/aerochrome.avif" type="image/avif">
+          <img src="content/aerochrome.jpg" alt="Aerochrome" loading="lazy" decoding="async">
+        </picture>
+        
+        <picture>
+          <source srcset="content/iceland_mountain.avif" type="image/avif">
+          <img src="content/iceland_mountain.jpg" alt="Iceland Mountain" loading="lazy" decoding="async">
+        </picture>
+        
+        <picture>
+          <source srcset="content/bokeh.avif" type="image/avif">
+          <img src="content/bokeh.jpg" alt="Bokeh" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
+
     <section aria-label="Image gallery" data-gallery="2">
       <div class="gallery">
-        <img src="content/redkite.jpg" alt="Red Kite" loading="lazy"/>
-        <img src="content/flyingbee.jpg" alt="Flying Bee" loading="lazy"/>
-        <img src="content/dandelion.jpg" alt="Dandelion" loading="lazy"/>
-        <img src="content/beech.jpg" alt="Beech" loading="lazy"/>
-        <img src="content/road.jpg" alt="Road" loading="lazy"/>
-        <img src="content/lion_tamarins.jpg" alt="Lion Tamarins" loading="lazy"/>
+        <picture>
+          <source srcset="content/redkite.avif" type="image/avif">
+          <img src="content/redkite.jpg" alt="Red Kite" loading="lazy" decoding="async">
+        </picture>
+        
+        <picture>
+          <source srcset="content/flyingbee.avif" type="image/avif">
+          <img src="content/flyingbee.jpg" alt="Flying Bee" loading="lazy" decoding="async">
+        </picture>
+        
+        <picture>
+          <source srcset="content/dandelion.avif" type="image/avif">
+          <img src="content/dandelion.jpg" alt="Dandelion" loading="lazy" decoding="async">
+        </picture>
+        
+        <picture>
+          <source srcset="content/beech.avif" type="image/avif">
+          <img src="content/beech.jpg" alt="Beech" loading="lazy" decoding="async">
+        </picture>
+        
+        <picture>
+          <source srcset="content/road.avif" type="image/avif">
+          <img src="content/road.jpg" alt="Road" loading="lazy" decoding="async">
+        </picture>
+        
+        <picture>
+          <source srcset="content/lion_tamarins.avif" type="image/avif">
+          <img src="content/lion_tamarins.jpg" alt="Lion Tamarins" loading="lazy" decoding="async">
+        </picture>
       </div>
     </section>
   </template>
@@ -145,65 +238,97 @@
 <div class="container-light">
   <!-- Card section -->
   <section class="cards-grid" aria-label="Featured cards">
+    
     <!-- Card 1 -->
     <article class="card">
-      <img src="content/glacier_waterfall.jpg" alt="Glacier waterfall" class="card__img" loading="lazy">
+      <picture>
+        <source srcset="content/glacier_waterfall.avif" type="image/avif">
+        <img src="content/glacier_waterfall.jpg" alt="Glacier waterfall" class="card__img" loading="lazy" decoding="async">
+      </picture>
       <div class="card__content">
         <h2 class="card__title">Icelandic Waterfall</h2>
         <p class="card__text">Waterfall on Iceland, with basalt columns on the sides and a glacier in the background. Shot with Sony A7R V and 100-400mm GM</p>
       </div>
     </article>
+
     <!-- Card 2 -->
     <article class="card">
-      <img src="content/aurora.jpg" alt="Aurora" class="card__img" loading="lazy">
+      <picture>
+        <source srcset="content/aurora.avif" type="image/avif">
+        <img src="content/aurora.jpg" alt="Aurora" class="card__img" loading="lazy" decoding="async">
+      </picture>
       <div class="card__content">
         <h2 class="card__title">Aurora Borealis</h2>
         <p class="card__text">Wide-angle shot of a somewhat rare occation with aurora in the south of Sweden. Shot with Sony A7C II and FE 20mm f/1.8 G.</p>
       </div>
     </article>
+
     <!-- Card 3 -->
     <article class="card">
-      <img src="content/puffin.jpg" alt="Puffin" class="card__img" loading="lazy">
+      <picture>
+        <source srcset="content/puffin.avif" type="image/avif">
+        <img src="content/puffin.jpg" alt="Puffin" class="card__img" loading="lazy" decoding="async">
+      </picture>
       <div class="card__content">
         <h2 class="card__title">Icelandic Puffins</h2>
         <p class="card__text">Fairly close shot of puffins on Iceland. Shot with Sony A7R V and 24-70mm f/2.8 GM II.</p>
       </div>
     </article>
+
     <!-- Card 4 -->
     <article class="card">
-      <img src="content/vert_waterfall.jpg" alt="Waterfall" class="card__img" loading="lazy">
+      <picture>
+        <source srcset="content/vert_waterfall.avif" type="image/avif">
+        <img src="content/vert_waterfall.jpg" alt="Waterfall" class="card__img" loading="lazy" decoding="async">
+      </picture>
       <div class="card__content">
         <h2 class="card__title">Fettjeå Waterfall</h2>
         <p class="card__text">Long exposure of the Fettjeå waterfall in Härjedalen, Sweden. Shot with Sony A7R V and 24-70mm f/2.8 GM II.</p>
       </div>
     </article>
+
     <!-- Card 5 -->
     <article class="card">
-      <img src="content/iceland_cliffs.jpg" alt="Iceland cliffs" class="card__img" loading="lazy">
+      <picture>
+        <source srcset="content/iceland_cliffs.avif" type="image/avif">
+        <img src="content/iceland_cliffs.jpg" alt="Iceland cliffs" class="card__img" loading="lazy" decoding="async">
+      </picture>
       <div class="card__content">
         <h2 class="card__title">Westman Islands Cliffs</h2>
         <p class="card__text">Evening overlooking the cliffs at Westman Island on Iceland. Shot with Sony A7R V and 24-70mm f/2.8 GM II.</p>
       </div>
     </article>
+
     <!-- Card 6 -->
     <article class="card">
-      <img src="content/flower.jpg" alt="Flower" class="card__img" loading="lazy">
+      <picture>
+        <source srcset="content/flower.avif" type="image/avif">
+        <img src="content/flower.jpg" alt="Flower" class="card__img" loading="lazy" decoding="async">
+      </picture>
       <div class="card__content">
         <h2 class="card__title">Spring Flower</h2>
         <p class="card__text">Maybe an apennine anemone. Just a nice flower picture I think. Shot with Sony A7R V and 100mm 2/8 Macro GM.</p>
       </div>
     </article>
+
     <!-- Card 7 -->
     <article class="card">
-      <img src="content/statue.jpg" alt="Amsterdam monument" class="card__img" loading="lazy">
+      <picture>
+        <source srcset="content/statue.avif" type="image/avif">
+        <img src="content/statue.jpg" alt="Amsterdam monument" class="card__img" loading="lazy" decoding="async">
+      </picture>
       <div class="card__content">
         <h2 class="card__title">When Everything Aligns</h2>
         <p class="card__text">The monument, the cleaner, the birds, the moon. All at once. Shot with Sony ZV-1.</p>
       </div>
     </article>
-     <!-- Card 8 -->
+
+    <!-- Card 8 -->
     <article class="card">
-      <img src="content/icy_fall.jpg" alt="Icy waterfall" class="card__img" loading="lazy">
+      <picture>
+        <source srcset="content/icy_fall.avif" type="image/avif">
+        <img src="content/icy_fall.jpg" alt="Icy waterfall" class="card__img" loading="lazy" decoding="async">
+      </picture>
       <div class="card__content">
         <h2 class="card__title">Icy waterfall</h2>
         <p class="card__text">Kvarnfallet in Halland, Sweden, a cold winters day. Shot with Fuji GFX 100s and 20-35mm f/4</p>
@@ -229,7 +354,8 @@
         <ul class="gear-list">
           <li>Sony A7R V (Main)</li>
           <li>Fuji GFX 100s (Landscape)</li>
-          <li>Olympus EM1 (Throw-away)</li>
+          <li>Sony ZV-E10 II (Backup/travel)</li>
+          <li>Olympus EM1 (Beater)</li>
           <li>Sony ZV-1 (Pocket)</li>
           <li>Other misc cams</li>
         </ul>
@@ -342,13 +468,38 @@ const lightbox = document.getElementById('lightbox');
 const lbImg    = document.getElementById('lb-img');
 const lbClose  = document.getElementById('lb-close');
 
-/*  Updated: now also listens to .card__img  */
+// Helper function to find the best image source (AVIF > JPEG)
+function getHighResSrc(img) {
+  // 1. Check if there is an explicit data attribute for a larger image
+  if (img.dataset.largeSrc) return img.dataset.largeSrc;
+
+  // 2. Check inside <picture> tags for AVIF
+  const picture = img.closest('picture');
+  if (picture) {
+    const avifSource = picture.querySelector('source[type="image/avif"]');
+    if (avifSource && avifSource.srcset) return avifSource.srcset;
+  }
+
+  // 3. Fallback to the standard src (JPEG)
+  return img.src;
+}
+
+/* Updated: now also listens to .card__img */
 document.addEventListener('click', e => {
   // Grab either a gallery image or a card image
   const img = e.target.closest('.gallery img, .card__img');
   if (!img) return;
-  const highResSrc = img.dataset.largeSrc || img.src;
-  lbImg.src = highResSrc.replace(/\/\d+\/\d+/, '/1200/900');
+
+  // Get the best source (AVIF preferred)
+  let highResSrc = getHighResSrc(img);
+
+  // Apply your specific URL transformation logic (if needed)
+  // This keeps your original functionality for resizing URLs
+  if (highResSrc.includes('/content/')) {
+      highResSrc = highResSrc.replace(/\/\d+\/\d+/, '/1200/900');
+  }
+
+  lbImg.src = highResSrc;
   lightbox.classList.add('active');
 });
 
