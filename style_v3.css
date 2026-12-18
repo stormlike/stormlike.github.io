@@ -415,20 +415,27 @@ body[data-theme="dark"] .gallery-toggle {
   .gallery { grid-template-columns: repeat(6, 1fr); }
 }
 
-.gallery img {
+.gallery picture {
+  display: block;              /* needed for overflow to apply */
+  width: 100%;
+  overflow: hidden;            /* keeps the zoom inside the frame */
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,.15);
+  cursor: pointer;
+}
+
+.gallery picture img {
   width: 100%;
   height: auto;
   aspect-ratio: 4/3;
   object-fit: cover;
-  border-radius: 6px;
-  box-shadow: 0 4px 8px rgba(0,0,0,.15);
-  cursor: pointer;
-  transition: transform .35s ease, box-shadow .25s ease;
+  display: block;              /* removes inline-gap under the image */
+  transition: transform .35s ease;
 }
 
-.gallery img:hover {
-  transform: scale(1.08);
-  box-shadow: 0 6px 12px rgba(0,0,0,.2);
+/* ── Hover: photo zooms in place, frame stays put ── */
+.gallery picture:hover img {
+  transform: scale(1.25);      /* tweak to taste (1.05–1.12) */
 }
 
 /* ────────────────────── CARD GRID & COMPONENTS ────────────────────── */
@@ -451,6 +458,7 @@ body[data-theme="dark"] .gallery-toggle {
   transition: transform 0.25s ease, box-shadow 0.25s ease;
   box-shadow: 0 4px 6px rgba(0,0,0,0.08);
 }
+
 [data-theme="dark"] .card {
   background-color: var(--color-accent-2);
 }
@@ -460,12 +468,24 @@ body[data-theme="dark"] .gallery-toggle {
   box-shadow: 0 8px 12px rgba(0,0,0,0.15);
 }
 
+/* ── Photo frame: clips the zoom to the image box only ── */
+.card picture {
+  display: block;              /* needed for overflow to apply */
+  overflow: hidden;            /* zoom stays inside the photo area */
+}
+
 .card__img {
   width: 100%;
   height: auto;
   aspect-ratio: 3/4;
-  display: block; 
+  display: block;
   cursor: pointer;
+  transition: transform .35s ease;
+}
+
+/* ── Hover: photo zooms in place, card lift unchanged ── */
+.card:hover .card__img {
+  transform: scale(1.15);
 }
 
 .card__content {
@@ -475,18 +495,18 @@ body[data-theme="dark"] .gallery-toggle {
 
 .card__title {
   margin: 0 0 0.5rem 0;
-  color: var(--color-accent-1); 
+  color: var(--color-accent-1);
   transition: color 0.25s ease;
 }
 
-.card:hover .card__title { 
+.card:hover .card__title {
   color: var(--bg-dark);
 }
 
-.card__text { 
-  margin: 0; 
-  line-height: 1.4; 
-  color: var(--text-primary); 
+.card__text {
+  margin: 0;
+  line-height: 1.4;
+  color: var(--text-primary);
 }
 
 /* ────────────────────── LIGHTBOX MODAL ────────────────────── */
